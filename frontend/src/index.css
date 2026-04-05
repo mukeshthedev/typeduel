@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-mt-bg: #e2e8f0;
+    --color-mt-primary: #10b981;
+    --color-mt-text: #1e293b;
+    --color-mt-sub: #64748b;
+    --color-mt-error: #ef4444;
+    --color-mt-error-extra: #b91c1c;
+  }
+  
+  .dark {
+    --color-mt-bg: #323437;
+    --color-mt-primary: #e2b714;
+    --color-mt-text: #d1d0c5;
+    --color-mt-sub: #646669;
+    --color-mt-error: #ca4754;
+    --color-mt-error-extra: #7e2a33;
+  }
+}
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-typewriter: 'Courier Prime', monospace;
+
+  --color-mt-bg: var(--color-mt-bg);
+  --color-mt-primary: var(--color-mt-primary);
+  --color-mt-text: var(--color-mt-text);
+  --color-mt-sub: var(--color-mt-sub);
+  --color-mt-error: var(--color-mt-error);
+  --color-mt-error-extra: var(--color-mt-error-extra);
+}
+
+body {
+  background-color: var(--color-mt-bg);
+  color: var(--color-mt-text);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+input, button {
+  outline: none;
+  font-family: inherit;
+}
